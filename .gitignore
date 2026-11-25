@@ -1,0 +1,22 @@
+# 构建产物与临时文件
+*.exe
+*.pdb
+*.pyc
+__pycache__/
+*.zip
+*.bmp
+*.log
+
+# 源码（闭源，不随仓库分发）
+_work/
+app/
+app2/
+engines/
+*.py
+*.c
+*.pyd
+*.dll
+
+# 系统文件
+.DS_Store
+Thumbs.db

@@ -20,3 +20,9 @@ engines/
 # 系统文件
 .DS_Store
 Thumbs.db
+
+# ����Ԥ��
+preview.html
+preview-gongyi.png
+
+.commitmsg.txt
